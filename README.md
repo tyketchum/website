@@ -41,6 +41,20 @@ All of it is in `docs/index.html`. Update these together so every source tells t
 
 Then update LinkedIn to match. Consistent wording across sources is what makes AI answers converge.
 
+## Notes: book reviews from Kindle highlights
+
+The only notes planned are book reviews built from my Kindle highlights. Not built yet: build the notes section, and a converter script, when the first book is ready.
+
+**Format (decided):** my take first, then a short selection of highlights.
+
+- Title, author, month I read it
+- My take: 3 to 5 sentences in my own words. This comes first and is the point of the page.
+- 5 to 10 highlights, each with a one-line reaction where I have one. Never the full highlight export: the page should be mostly my words, and short quotes with commentary keep it clearly within book-review norms.
+- Optional: who should read it
+- JSON-LD: `Review` of a `Book` (name, author), with `author` pointing to `https://tyketchum.com/#person`
+
+**Workflow to build:** export a book's highlights from the Kindle app (Notebook, then Export), drop the file in the repo, and a one-shot script (`scripts/`) turns it into a draft page in `docs/notes/`. I trim the highlights, write the take, and push. The output stays plain HTML; the script is a drafting aid, not a build step.
+
 ## Adding a note
 
 1. Copy `templates/note.html` to `docs/notes/short-slug.html`. Fill in the title, description, date and body.
