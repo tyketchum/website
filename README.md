@@ -34,7 +34,7 @@ Open http://localhost:8000. Edit, refresh, commit, push. The live site updates a
 
 All of it is in `docs/index.html`. Update these together so every source tells the same story:
 
-1. `<title>` and `<meta name="description">`
+1. `<title>` and `<meta name="description">` (keep the description under 160 characters; search results cut it off after that)
 2. `og:description` (and `og.png` if the one-liner changes: `node scripts/render-images.js`)
 3. The JSON-LD block: `description`, `disambiguatingDescription`, `jobTitle`, `worksFor`, `knowsAbout`
 4. The visible text: the lede under my name, the paragraphs, and the Path list
