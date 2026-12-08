@@ -1,0 +1,125 @@
+:root {
+  --bg: #fbfaf7;
+  --text: #1d1d1b;
+  --muted: #6b6862;
+  --rule: #e6e3dc;
+  --accent: #a8420c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151515;
+    --text: #e9e7e3;
+    --muted: #9c9891;
+    --rule: #2c2b29;
+    --accent: #ff9c5f;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 4rem 1.375rem 3rem;
+}
+
+.intro { margin-bottom: 2.25rem; }
+
+.headshot {
+  display: block;
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem;
+}
+
+.lede {
+  font-size: 1.1875rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+h2 {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2.75rem 0 0.75rem;
+}
+
+p { margin: 0 0 1.1rem; }
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover { text-decoration-thickness: 2px; }
+
+.muted { color: var(--muted); font-size: 0.9375rem; white-space: nowrap; }
+
+.path {
+  display: grid;
+  grid-template-columns: 6.25rem 1fr;
+  gap: 0.6rem 1rem;
+  margin: 0;
+}
+.path dt {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.1rem;
+}
+.path dd { margin: 0; }
+
+.plain { list-style: none; padding: 0; margin: 0; }
+.plain li { margin-bottom: 0.45rem; }
+
+figure { margin: 1.75rem 0 0; }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 26rem) {
+  main { padding-top: 2.75rem; }
+  .path { grid-template-columns: 1fr; gap: 0; }
+  .path dt { padding-top: 0; }
+  .path dd { margin-bottom: 0.75rem; }
+}

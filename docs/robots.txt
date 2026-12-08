@@ -1,0 +1,5 @@
+# Every crawler is welcome, including search engines and AI crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: https://tyketchum.com/sitemap.xml
