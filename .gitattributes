@@ -1,0 +1,2 @@
+# Count the website in GitHub's language bar. GitHub skips folders named docs/ by default.
+docs/** linguist-documentation=false
